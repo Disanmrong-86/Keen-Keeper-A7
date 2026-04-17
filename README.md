@@ -20,7 +20,3 @@ In our busy lives, we often forget to maintain regular contact with people who m
 
 ---
 
-### 🚀 How to Run Locally
-1. Clone the repo: `git clone https://github.com/your-username/keenkeeper.git`
-2. Install dependencies: `npm install`
-3. Start the project: `npm run dev`
