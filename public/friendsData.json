@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "picture": "https://randomuser.me/api/portraits/men/12.jpg",
+    "email": "john.doe@gmail.com",
+    "days_since_contact": 12,
+    "status": "overdue",
+    "tags": ["college", "close friend"],
+    "bio": "Met in university. Love hiking together.",
+    "goal": 14,
+    "next_due_date": "2025-07-20"
+  },
+  {
+    "id": 2,
+    "name": "Sarah Kim",
+    "picture": "https://randomuser.me/api/portraits/women/45.jpg",
+    "email": "sarah.kim@yahoo.com",
+    "days_since_contact": 5,
+    "status": "on-track",
+    "tags": ["work", "mentor"],
+    "bio": "Former manager at my first job. We catch up over coffee.",
+    "goal": 10,
+    "next_due_date": "2025-04-25"
+  },
+  {
+    "id": 3,
+    "name": "Carlos Ramirez",
+    "picture": "https://randomuser.me/api/portraits/men/33.jpg",
+    "email": "carlos.ramirez@hotmail.com",
+    "days_since_contact": 9,
+    "status": "almost due",
+    "tags": ["soccer team", "neighbor"],
+    "bio": "Played soccer together in high school. Lives nearby.",
+    "goal": 10,
+    "next_due_date": "2025-04-28"
+  },
+  {
+    "id": 4,
+    "name": "Emily Zhang",
+    "picture": "https://randomuser.me/api/portraits/women/68.jpg",
+    "email": "emily.zhang@gmail.com",
+    "days_since_contact": 2,
+    "status": "on-track",
+    "tags": ["college", "travel buddy"],
+    "bio": "Studied abroad together in Italy. Loves photography.",
+    "goal": 7,
+    "next_due_date": "2025-04-22"
+  },
+  {
+    "id": 5,
+    "name": "David Patel",
+    "picture": "https://randomuser.me/api/portraits/men/77.jpg",
+    "email": "david.patel@outlook.com",
+    "days_since_contact": 15,
+    "status": "overdue",
+    "tags": ["startup", "tech friend"],
+    "bio": "Met at a hackathon. We brainstorm app ideas often.",
+    "goal": 14,
+    "next_due_date": "2025-04-19"
+  },
+  {
+    "id": 6,
+    "name": "Anna Müller",
+    "picture": "https://randomuser.me/api/portraits/women/21.jpg",
+    "email": "anna.mueller@gmail.com",
+    "days_since_contact": 6,
+    "status": "almost due",
+    "tags": ["exchange program", "pen pal"],
+    "bio": "Met during German exchange program. We write letters.",
+    "goal": 7,
+    "next_due_date": "2025-04-23"
+  },
+  {
+    "id": 7,
+    "name": "Michael Brown",
+    "picture": "https://randomuser.me/api/portraits/men/56.jpg",
+    "email": "michael.brown@gmail.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": ["gym", "fitness buddy"],
+    "bio": "Workout partner at the local gym. Big into nutrition.",
+    "goal": 7,
+    "next_due_date": "2025-04-22"
+  },
+  {
+    "id": 8,
+    "name": "Priya Singh",
+    "picture": "https://randomuser.me/api/portraits/women/14.jpg",
+    "email": "priya.singh@yahoo.com",
+    "days_since_contact": 20,
+    "status": "overdue",
+    "tags": ["childhood friend", "family friend"],
+    "bio": "Grew up together in the same neighborhood.",
+    "goal": 14,
+    "next_due_date": "2025-04-17"
+  },
+  {
+    "id": 9,
+    "name": "James Wilson",
+    "picture": "https://randomuser.me/api/portraits/men/91.jpg",
+    "email": "james.wilson@gmail.com",
+    "days_since_contact": 8,
+    "status": "almost due",
+    "tags": ["college", "gaming buddy"],
+    "bio": "We play online games together every weekend.",
+    "goal": 10,
+    "next_due_date": "2025-04-26"
+  },
+  {
+    "id": 10,
+    "name": "Laura Chen",
+    "picture": "https://randomuser.me/api/portraits/women/32.jpg",
+    "email": "laura.chen@outlook.com",
+    "days_since_contact": 1,
+    "status": "on-track",
+    "tags": ["book club", "close friend"],
+    "bio": "Met at a local book club. Loves mystery novels.",
+    "goal": 7,
+    "next_due_date": "2025-04-21"
+  }
+]

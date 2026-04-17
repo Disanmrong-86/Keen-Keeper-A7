@@ -1,0 +1,15 @@
+import React from 'react';
+
+const NotPage = () => {
+    return (
+         <div className="text-center space-y-2 mt-7">
+      <h1>404 - Page Not Found</h1>
+      <p>The page you are looking for does not exist.</p>
+      <Link to="/">
+        <button className="btn bg-green-500 text-white">Go Back Home</button>
+      </Link>
+    </div>
+    );
+};
+
+export default NotPage;
